@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-container": "#b7b5af",
+                    "secondary-fixed": "#ffdcc5",
+                    "error": "#ba1a1a",
+                    "on-secondary-container": "#794e2e",
+                    "surface-container-low": "#f4f4ee",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed": "#062100",
+                    "primary": "#173809",
+                    "on-surface": "#1a1c19",
+                    "inverse-on-surface": "#f1f1ec",
+                    "on-error-container": "#93000a",
+                    "surface-variant": "#e3e3de",
+                    "on-primary-fixed-variant": "#2d4f1e",
+                    "secondary": "#805533",
+                    "error-container": "#ffdad6",
+                    "background": "#fafaf4",
+                    "tertiary-container": "#474742",
+                    "surface-container": "#eeeee9",
+                    "surface-container-high": "#e8e8e3",
+                    "inverse-primary": "#a9d293",
+                    "secondary-container": "#fdc39a",
+                    "on-surface-variant": "#43493e",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-fixed": "#301400",
+                    "on-primary-container": "#98c083",
+                    "on-tertiary-fixed": "#1c1c18",
+                    "primary-container": "#2d4f1e",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#fafaf4",
+                    "surface-tint": "#446733",
+                    "tertiary": "#31312c",
+                    "surface-dim": "#dadad5",
+                    "primary-fixed-dim": "#a9d293",
+                    "secondary-fixed-dim": "#f4bb92",
+                    "tertiary-fixed-dim": "#c9c6c0",
+                    "surface-container-highest": "#e3e3de",
+                    "inverse-surface": "#2f312e",
+                    "primary-fixed": "#c5efad",
+                    "outline": "#73796d",
+                    "on-background": "#1a1c19",
+                    "on-secondary-fixed-variant": "#653d1e",
+                    "surface": "#fafaf4",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#474742",
+                    "outline-variant": "#c3c8bb",
+                    "tertiary-fixed": "#e5e2db"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-margin": "20px",
+                    "stack-md": "16px",
+                    "stack-sm": "8px",
+                    "gutter": "16px",
+                    "stack-lg": "24px",
+                    "unit": "8px"
+            },
+            "fontFamily": {
+                    "body-sm": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "title-sm": ["Inter"],
+                    "body-md": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "headline-md": ["Inter"]
+            },
+            "fontSize": {
+                    "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                    "title-sm": ["18px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "display-lg": ["36px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="bg-[#FCFBF7] dark:bg-stone-950 border-b border-[#E5E2D9] dark:border-stone-800 flex justify-between items-center px-5 h-16 w-full fixed top-0 z-50">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-[#2D4F1E] dark:text-emerald-500 hover:bg-stone-100 dark:hover:bg-stone-900 transition-colors p-2 rounded-full active:scale-95 duration-150" data-icon="menu">menu</button>
+<h1 class="text-xl font-bold text-[#2D4F1E] dark:text-emerald-500 font-['Inter'] tracking-tight">AgriConnect</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="material-symbols-outlined text-[#2D4F1E] dark:text-emerald-500 hover:bg-stone-100 dark:hover:bg-stone-900 transition-colors p-2 rounded-full active:scale-95 duration-150" data-icon="shopping_cart">shopping_cart</button>
+</div>
+</header>
+<main class="pt-20 px-container-margin max-w-5xl mx-auto space-y-stack-lg">
+<!-- Search & Welcome -->
+<section class="space-y-stack-md mt-4">
+<div class="flex flex-col gap-1">
+<h2 class="font-display-lg text-display-lg text-primary">Good Morning, Steward</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Monitor your trades and live market movements.</p>
+</div>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-low border border-outline-variant rounded-xl focus:ring-2 focus:ring-primary focus:border-primary transition-all outline-none font-body-md" placeholder="Search commodities, origins, or logistics..." type="text"/>
+</div>
+</section>
+<!-- Market Overview (Bento Style) -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Price Index Card -->
+<div class="md:col-span-2 bg-surface-container-lowest border border-outline-variant rounded-xl p-stack-md flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-center mb-stack-sm">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Global Price Index</span>
+<span class="bg-primary-container text-on-primary-container text-[10px] px-2 py-1 rounded-full font-bold">+2.4% Today</span>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="font-display-lg text-display-lg text-primary">$1,248.50</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">/ Metric Tonne</span>
+</div>
+</div>
+<div class="mt-stack-lg h-32 flex items-end gap-1 px-2">
+<div class="flex-1 bg-primary/20 rounded-t-sm h-[40%]"></div>
+<div class="flex-1 bg-primary/20 rounded-t-sm h-[60%]"></div>
+<div class="flex-1 bg-primary/20 rounded-t-sm h-[45%]"></div>
+<div class="flex-1 bg-primary/20 rounded-t-sm h-[80%]"></div>
+<div class="flex-1 bg-primary/20 rounded-t-sm h-[65%]"></div>
+<div class="flex-1 bg-primary rounded-t-sm h-[100%]"></div>
+</div>
+</div>
+<!-- Quick Action Stats -->
+<div class="space-y-gutter">
+<div class="bg-secondary-container p-stack-md rounded-xl border border-secondary/20 h-[calc(50%-8px)] flex flex-col justify-center">
+<span class="font-label-caps text-label-caps text-on-secondary-container">ACTIVE LISTINGS</span>
+<span class="font-headline-md text-headline-md text-secondary">24 Containers</span>
+</div>
+<div class="bg-surface-container p-stack-md rounded-xl border border-outline-variant h-[calc(50%-8px)] flex flex-col justify-center">
+<span class="font-label-caps text-label-caps text-on-surface-variant">QUALITY VERIFIED</span>
+<div class="flex items-center gap-2">
+<span class="font-headline-md text-headline-md text-on-surface">98.2%</span>
+<span class="material-symbols-outlined text-primary" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Quick Buy/Sell Actions -->
+<section class="flex gap-4">
+<button class="flex-1 bg-primary text-on-primary font-title-sm text-title-sm py-4 rounded-xl shadow-lg shadow-primary/10 flex items-center justify-center gap-2 hover:opacity-90 transition-opacity active:scale-[0.98]">
+<span class="material-symbols-outlined" data-icon="shopping_basket">shopping_basket</span>
+                Buy
+            </button>
+<button class="flex-1 bg-white border-2 border-primary text-primary font-title-sm text-title-sm py-4 rounded-xl flex items-center justify-center gap-2 hover:bg-primary/5 transition-colors active:scale-[0.98]">
+<span class="material-symbols-outlined" data-icon="sell">sell</span>
+                Sell
+            </button>
+</section>
+<!-- Featured Commodities -->
+<section class="space-y-stack-md">
+<div class="flex justify-between items-end">
+<h3 class="font-headline-md text-headline-md text-primary">Live Market</h3>
+<a class="font-label-caps text-label-caps text-secondary underline" href="#">View All</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Cocoa Card -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden group">
+<div class="h-40 w-full relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="close-up of raw cocoa beans in a wooden bowl with warm earth-toned lighting and soft textures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAAz9VtFlaImNyaae8G9ukT0_x5VZf3DCY8nvo1JMwdma2LoYPuztPCUURcavamJWjIf9wohaF5YkpzsPfDFEEYedwpTI64aQAJd9u5KjCHMSI2-D_wfk_wXIjsvY9azDBcJNzmlYdxAO64qN65z9Bfyo80Yw3jBOZHHaYlzodNCi9JTLMn6zhoWq1L4873C4lznZSf2GgaDHnQRSmIcoq2Ft7O9UyOqRTO5izfdG5EAxSW04qc8dtaM4UvW4JXNzSLbvXKKMqyE8"/>
+<span class="absolute top-2 right-2 bg-background/90 backdrop-blur-sm px-2 py-1 rounded text-[10px] font-bold text-primary border border-outline-variant">GRADE AAA</span>
+</div>
+<div class="p-stack-md space-y-2">
+<h4 class="font-title-sm text-title-sm text-on-surface">Ivory Coast Cocoa</h4>
+<div class="flex justify-between items-center">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Est. Delivery: 12d</span>
+<span class="font-title-sm text-title-sm text-primary">$2,450.00</span>
+</div>
+<div class="flex gap-2 pt-2">
+<span class="px-2 py-1 bg-surface-container text-on-surface-variant text-[10px] font-bold rounded">FERMENTED</span>
+<span class="px-2 py-1 bg-surface-container text-on-surface-variant text-[10px] font-bold rounded">CERTIFIED</span>
+</div>
+</div>
+</div>
+<!-- Coffee Card -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden group">
+<div class="h-40 w-full relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="unprocessed green coffee beans drying on a burlap sack in a bright morning sunlit farm setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOeNtnXmN7KQMHqyWmG1zyC37eON0HB8R4ojY9Wj2gIKvuPEM9gUz2muHc_Wz0q_t5h2ym7HbG1hYNX0UA2tshscsL_8pWlIrLLIwErV7JDkP9qXVpOABpdIO11dsDPNcjXDgtd6ZasDQQaXoICfWDVlhsgpKvl8yWY0mMNvB_kk4J3amK9Mjg-7fkJa8MlUH6J57FP7vqwc8vLEoF2EqVYcILMiP0srcXMxlsSgj4Sz7Eqq_NZfUKB7vcztQ05UiAJ3iTAw4CbCc"/>
+<span class="absolute top-2 right-2 bg-background/90 backdrop-blur-sm px-2 py-1 rounded text-[10px] font-bold text-primary border border-outline-variant">ARABICA</span>
+</div>
+<div class="p-stack-md space-y-2">
+<h4 class="font-title-sm text-title-sm text-on-surface">Ethiopian Yirgacheffe</h4>
+<div class="flex justify-between items-center">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Est. Delivery: 18d</span>
+<span class="font-title-sm text-title-sm text-primary">$4,120.00</span>
+</div>
+<div class="flex gap-2 pt-2">
+<span class="px-2 py-1 bg-surface-container text-on-surface-variant text-[10px] font-bold rounded">WASHED</span>
+<span class="px-2 py-1 bg-surface-container text-on-surface-variant text-[10px] font-bold rounded">DIRECT TRADE</span>
+</div>
+</div>
+</div>
+<!-- Corn Card -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden group">
+<div class="h-40 w-full relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="golden yellow field corn kernels in a metal grain bin with bright natural light reflecting off the surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBH3APBCYe0rL-5vfDv9nQDSr2TU26Q0WH6SwWy9piOtw0OKnMy9Q0opXN6USVS_8Yl5JX3ZPFcNl7OjYMw3VGq_98ZjpiSPuuRRoEqhT7fYUTQbs2GvY2DQjYzP1ySztefKANEL2Lk2vJlAsUx5iCfIqApUE07j5oM_qM-qVUPbGGPXuWOuSPm0O2JlBJgv4_lPwNyLFBGGo_hRv1giiaAwuVsncB27cxJLGz91trOvE_gjKevdegZLUPDnbB9Zpp4UH8CIqfv9aw"/>
+<span class="absolute top-2 right-2 bg-background/90 backdrop-blur-sm px-2 py-1 rounded text-[10px] font-bold text-primary border border-outline-variant">YELLOW #2</span>
+</div>
+<div class="p-stack-md space-y-2">
+<h4 class="font-title-sm text-title-sm text-on-surface">Brazilian Yellow Corn</h4>
+<div class="flex justify-between items-center">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Est. Delivery: 5d</span>
+<span class="font-title-sm text-title-sm text-primary">$215.50</span>
+</div>
+<div class="flex gap-2 pt-2">
+<span class="px-2 py-1 bg-surface-container text-on-surface-variant text-[10px] font-bold rounded">BULK</span>
+<span class="px-2 py-1 bg-surface-container text-on-surface-variant text-[10px] font-bold rounded">NON-GMO</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Logistics Insights -->
+<section class="bg-primary-container text-on-primary-container p-stack-lg rounded-xl overflow-hidden relative">
+<div class="relative z-10 space-y-stack-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="local_shipping">local_shipping</span>
+<h4 class="font-title-sm text-title-sm uppercase tracking-widest">Logistics Update</h4>
+</div>
+<p class="font-body-md text-body-md opacity-90 max-w-lg">New shipping corridors opened through the Port of Santos. Expected reduction in freight costs for South American exports by 12% this quarter.</p>
+<button class="bg-on-primary-container text-primary px-6 py-2 rounded-full font-label-caps text-label-caps hover:bg-white transition-colors">Read Report</button>
+</div>
+<!-- Decorative circle -->
+<div class="absolute -right-12 -bottom-12 w-48 h-48 bg-primary-fixed-dim/20 rounded-full blur-3xl"></div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 pb-safe bg-[#FCFBF7]/90 backdrop-blur-md border-t border-[#E5E2D9] dark:border-stone-800">
+<!-- Home Active -->
+<a class="flex flex-col items-center justify-center text-[#2D4F1E] dark:text-emerald-400 bg-[#F4F1EA] dark:bg-stone-900 rounded-xl px-3 py-1 transition-opacity active:opacity-80" href="#">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="text-[11px] font-medium uppercase tracking-wider font-['Inter'] mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-600 px-3 py-1 hover:text-[#2D4F1E] dark:hover:text-emerald-300 transition-opacity active:opacity-80" href="#">
+<span class="material-symbols-outlined" data-icon="storefront">storefront</span>
+<span class="text-[11px] font-medium uppercase tracking-wider font-['Inter'] mt-1">Market</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-600 px-3 py-1 hover:text-[#2D4F1E] dark:hover:text-emerald-300 transition-opacity active:opacity-80" href="#">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+<span class="text-[11px] font-medium uppercase tracking-wider font-['Inter'] mt-1">Sell</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-600 px-3 py-1 hover:text-[#2D4F1E] dark:hover:text-emerald-300 transition-opacity active:opacity-80" href="#">
+<span class="material-symbols-outlined" data-icon="local_shipping">local_shipping</span>
+<span class="text-[11px] font-medium uppercase tracking-wider font-['Inter'] mt-1">Logistics</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-600 px-3 py-1 hover:text-[#2D4F1E] dark:hover:text-emerald-300 transition-opacity active:opacity-80" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-[11px] font-medium uppercase tracking-wider font-['Inter'] mt-1">Account</span>
+</a>
+</nav>
+<!-- FAB (Suppressed on Home according to shell rule, but provided as a contextual action for Quick Trade if needed - here we stick to the provided UI request) -->
+</body></html>

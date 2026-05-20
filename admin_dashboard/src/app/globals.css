@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #00180e;
+    --foreground: #c4ecd6;
+    
+    --surface: #00180e;
+    --surface-low: #002114;
+    --surface-high: #0b3022;
+    --surface-highest: #183b2c;
+    
+    --primary: #dac49b;
+    --on-primary: #3c2f11;
+    
+    --secondary: #a8cfba;
+    --error: #ffb4ab;
+  }
+
+  body {
+    @apply bg-forest text-foreground selection:bg-primary/30;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-forest/70 backdrop-blur-xl border-none;
+  }
+  
+  .card-stack {
+    @apply bg-forest-light transition-colors duration-200;
+  }
+  
+  .card-lift {
+    @apply bg-forest-lighter transition-all duration-200;
+  }
+
+  /* No-line rule: use background shifts instead of borders */
+  .section-divide {
+    @apply bg-forest-light;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-forest;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-forest-lighter rounded-full hover:bg-primary/20 transition-colors;
+}

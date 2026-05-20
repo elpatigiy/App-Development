@@ -1,0 +1,39 @@
+
+  Auth
+    OAuth Providers:   github, google
+    Email Verification: Yes
+    Password Policy:
+      Min Length: 6, requireLowercase: false, requireNumber: false, requireSpecialChar: false, requireUppercase: false
+    Verify Email Method: code
+    Reset Password Method: code
+
+  Database
+    Size: 10.29 MB
+    No tables.
+
+  Storage
+    Size: 0.0 KB
+    No buckets.
+
+  Functions
+    No functions deployed.
+
+  AI Models
+[90m┌───────────────────────────────────[39m[90m┬─────────────[39m[90m┬─────────────┐[39m
+[90m│[39m[36m Model                             [39m[90m│[39m[36m Input       [39m[90m│[39m[36m Output      [39m[90m│[39m
+[90m├───────────────────────────────────[39m[90m┼─────────────[39m[90m┼─────────────┤[39m
+[90m│[39m deepseek/deepseek-v3.2            [90m│[39m text, image [90m│[39m text        [90m│[39m
+[90m├───────────────────────────────────[39m[90m┼─────────────[39m[90m┼─────────────┤[39m
+[90m│[39m minimax/minimax-m2.1              [90m│[39m text, image [90m│[39m text        [90m│[39m
+[90m├───────────────────────────────────[39m[90m┼─────────────[39m[90m┼─────────────┤[39m
+[90m│[39m x-ai/grok-4.1-fast                [90m│[39m text, image [90m│[39m text        [90m│[39m
+[90m├───────────────────────────────────[39m[90m┼─────────────[39m[90m┼─────────────┤[39m
+[90m│[39m anthropic/claude-sonnet-4.5       [90m│[39m text, image [90m│[39m text        [90m│[39m
+[90m├───────────────────────────────────[39m[90m┼─────────────[39m[90m┼─────────────┤[39m
+[90m│[39m openai/gpt-4o-mini                [90m│[39m text, image [90m│[39m text        [90m│[39m
+[90m├───────────────────────────────────[39m[90m┼─────────────[39m[90m┼─────────────┤[39m
+[90m│[39m google/gemini-3-pro-image-preview [90m│[39m text, image [90m│[39m text, image [90m│[39m
+[90m└───────────────────────────────────[39m[90m┴─────────────[39m[90m┴─────────────┘[39m
+
+  Version: 1.0.0
+
